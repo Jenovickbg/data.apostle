@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 60 220 460" role="img" aria-label="Le héros de Data Apostle, en sweat à capuche bleu nuit"><g>
+<ellipse cx="150" cy="508" rx="92" ry="12" fill="#000" opacity=".35"/>
+<path d="M106 380 L102 486 Q102 494 112 494 L138 494 L144 392 Z" fill="#142330"/>
+<path d="M194 380 L198 486 Q198 494 188 494 L162 494 L156 392 Z" fill="#0F1C27"/>
+<path d="M96 484 Q96 476 108 476 L140 476 Q150 478 150 490 L150 502 Q150 508 142 508 L94 508 Q86 508 88 500 Z" fill="#FFFFFF"/>
+<path d="M204 484 Q204 476 192 476 L160 476 Q150 478 150 490 L150 502 Q150 508 158 508 L206 508 Q214 508 212 500 Z" fill="#E6E3DC"/>
+<rect x="88" y="500" width="62" height="6" rx="3" fill="#D8D4CB"/><rect x="150" y="500" width="62" height="6" rx="3" fill="#CFCBC2"/>
+<path d="M150 196 Q96 196 82 236 Q70 300 88 392 Q150 404 212 392 Q230 300 218 236 Q204 196 150 196 Z" fill="#1E3F5A"/>
+<path d="M150 196 Q204 196 218 236 Q230 300 212 392 Q182 398 150 400 Z" fill="#12283B" opacity=".55"/>
+<path d="M88 250 Q84 300 92 370" stroke="#2E5A7C" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M112 318 L188 318 L196 366 Q150 374 104 366 Z" fill="#12283B"/>
+<path d="M78 232 Q52 300 70 360 Q78 376 92 368 Q100 320 112 270 Z" fill="#1E3F5A"/><path d="M222 232 Q248 300 230 360 Q222 376 208 368 Q200 320 188 270 Z" fill="#12283B"/>
+<path d="M150 70 Q86 70 80 140 Q78 196 110 222 Q150 238 190 222 Q222 196 220 140 Q214 70 150 70 Z" fill="#1E3F5A"/>
+<path d="M150 70 Q214 70 220 140 Q222 196 190 222 Q170 230 150 232 Z" fill="#12283B" opacity=".5"/>
+<path d="M96 110 Q86 140 92 180" stroke="#2E5A7C" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M150 96 Q104 98 104 150 Q104 206 150 210 Q196 206 196 150 Q196 98 150 96 Z" fill="#0B1A26"/>
+<circle cx="150" cy="156" r="40" fill="#F5F2EA"/>
+<path d="M150 116 A40 40 0 0 1 190 156 A40 40 0 0 1 176 186 A44 44 0 0 0 150 116 Z" fill="#D9D4C8" opacity=".6"/>
+<circle cx="136" cy="152" r="5" fill="#111"/><circle cx="164" cy="152" r="5" fill="#111"/>
+<path d="M141 172 Q150 177 159 172" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M132 212 Q128 240 132 268" stroke="#FFC247" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M168 212 Q172 240 168 268" stroke="#FFC247" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="127" y="264" width="10" height="16" rx="4" fill="#FFC247"/><rect x="163" y="264" width="10" height="16" rx="4" fill="#FFC247"/>
+</g></svg>

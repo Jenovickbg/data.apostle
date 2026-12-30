@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Une fois le domaine connu, remplacez l'adresse ci-dessous et retirez le #
+# Sitemap: https://VOTRE-DOMAINE/sitemap.xml

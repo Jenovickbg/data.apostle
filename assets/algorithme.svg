@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 30 180 590" role="img" aria-label="L’algorithme, silhouette sombre à l’œil rouge"><defs><radialGradient id="eg"><stop offset="0" stop-color="#FF3B2B" stop-opacity=".85"/><stop offset=".35" stop-color="#FF3B2B" stop-opacity=".35"/><stop offset="1" stop-color="#FF3B2B" stop-opacity="0"/></radialGradient></defs><style>@keyframes p{0%,100%{opacity:1}50%{opacity:.55}}.pulse{animation:p 3.2s ease-in-out infinite;transform-origin:center}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style><g>
+<ellipse cx="150" cy="608" rx="80" ry="10" fill="#000" opacity=".4"/>
+<path d="M150 150 Q104 152 96 200 L76 560 Q74 596 102 600 L198 600 Q226 596 224 560 L204 200 Q196 152 150 150 Z" fill="#0B1219"/>
+<path d="M150 150 Q104 152 96 200 L76 560 Q74 596 102 600" stroke="#33485A" stroke-width="3" fill="none"/>
+<path d="M150 154 L150 600" stroke="#05090D" stroke-width="3"/>
+<path d="M108 168 L150 250 L192 168 Q176 156 150 154 Q124 156 108 168 Z" fill="#070C11"/>
+<path d="M98 214 Q70 330 86 420 Q92 432 104 426 Q104 330 116 250 Z" fill="#0E1720"/>
+<path d="M202 214 Q234 300 220 360 L190 372 L186 350 L206 340 Q204 300 186 250 Z" fill="#0E1720"/>
+<g transform="rotate(-10 196 352)"><rect x="168" y="322" width="52" height="66" rx="4" fill="#E9E2D0"/><rect x="168" y="322" width="7" height="66" fill="#B9B09A"/>
+<path d="M182 340 H210 M182 352 H206 M182 364 H212 M182 376 H200" stroke="#8B8270" stroke-width="2.5"/></g>
+<ellipse cx="150" cy="96" rx="44" ry="56" fill="#05090D"/>
+<path d="M108 80 Q112 52 140 42" stroke="#33485A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle class="pulse" cx="164" cy="90" r="34" fill="url(#eg)"/>
+<circle cx="164" cy="90" r="11" fill="#FF3B2B"/><circle cx="160" cy="86" r="3.5" fill="#FFD6CF"/>
+</g></svg>
